@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recipe · a Hack Club YSWS</title>
+<meta name="description" content="Build a hardware project, write the recipe on Instructables so anyone can remake it, and enter it in a live contest. A Hack Club YSWS for teens 13-18.">
+<link rel="canonical" href="https://recipe.briyan.xyz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Recipe · a Hack Club YSWS">
+<meta property="og:title" content="Recipe · a Hack Club YSWS">
+<meta property="og:description" content="Build a hardware project, write the recipe on Instructables so anyone can remake it, and enter it in a live contest. A Hack Club YSWS for teens 13-18.">
+<meta property="og:url" content="https://recipe.briyan.xyz/">
+<meta property="og:image" content="https://recipe.briyan.xyz/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6E2417">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/BriHand.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chilanka&amp;family=Kalam:wght@400;700&amp;family=Old+Standard+TT:wght@400;700&amp;family=Noto+Serif+Malayalam:wght@500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+body{margin:0;background:#6E2417}
+
+a{color:#1B2B66}a:hover{color:#8E1F12}
+.floor{background-color:#6E2417;background-image:radial-gradient(ellipse 60% 45% at 18% 8%,rgba(255,215,195,.17),transparent 70%),radial-gradient(ellipse 70% 60% at 90% 100%,rgba(30,4,0,.45),transparent 70%)}
+.kraft{background-color:#C9A779;background-image:radial-gradient(ellipse 40% 30% at 70% 60%,rgba(120,80,30,.12),transparent 70%)}
+.ruled{background-color:#EEE4C6;background-image:repeating-linear-gradient(to bottom,transparent 0 29px,#A7BBDA 29px 30px);background-repeat:no-repeat;background-position:0 99px;background-size:100% calc(100% - 140px)}
+.mark{transition:transform .18s ease}
+.mark:hover{transform:translateY(-9px)}
+.mark:focus-visible,.idx a:focus-visible,.pto:focus-visible{outline:3px solid #E0A526;outline-offset:3px}
+.idx a{text-decoration:none}
+.idx a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.pto:hover .ear{transform:scale(1.25)}
+.washi{position:absolute;height:24px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.3);opacity:.86}
+.snap{position:absolute;margin:0;background:#F7F3EA;padding:7px;box-shadow:2px 4px 6px rgba(40,20,5,.28)}
+.snap img{display:block;width:100%;height:auto}
+.ear{transition:transform .2s ease;transform-origin:100% 100%}
+@media (max-width:960px){
+  .floor{padding:20px 12px 40px !important}
+  .book{transform:none !important;height:auto !important;flex-direction:column !important;gap:14px}
+  .leaf{flex:0 0 auto !important;min-height:auto !important}
+  .collage,.rc{position:static !important;display:flex;flex-direction:column;gap:22px;padding:36px 22px !important}
+  .rc{padding:28px 20px 36px 88px !important;gap:14px}
+  .collage > *,.rc > *{position:relative !important;left:auto !important;top:auto !important;right:auto !important;bottom:auto !important;width:auto !important;max-width:100%;align-self:flex-start}
+  .rc > *{transform:none !important}
+  .rc h1{font-size:40px !important}
+  .rc .idx{align-self:stretch}
+  .marks{position:static !important;display:flex !important;flex-wrap:wrap;gap:8px;height:auto !important;padding:12px 12px 0 88px;z-index:auto !important}
+  .mark{position:relative !important;left:auto !important;top:auto !important;height:auto !important}
+  .scatter,.floorx{display:none !important}
+  .ship{width:170px !important;height:170px !important}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<svg width="0" height="0" style="position: absolute" aria-hidden="true">
+  <defs>
+    <filter id="fibre" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9 .25" numOctaves="3" seed="4"></feTurbulence>
+      <feColorMatrix values="0 0 0 0 .35  0 0 0 0 .22  0 0 0 0 .08  0 0 0 .22 0"></feColorMatrix>
+    </filter>
+    <filter id="paperfox" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="3" seed="9"></feTurbulence>
+      <feColorMatrix values="0 0 0 0 .55  0 0 0 0 .38  0 0 0 0 .12  1.6 0 0 0 -.92"></feColorMatrix>
+    </filter>
+    <filter id="mottle" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".006 .01" numOctaves="4" seed="2"></feTurbulence>
+      <feColorMatrix values="0 0 0 0 .15  0 0 0 0 .02  0 0 0 0 0  0 0 0 .5 0"></feColorMatrix>
+    </filter>
+    <filter id="smudge"><feTurbulence type="fractalNoise" baseFrequency=".08" numOctaves="2" seed="6"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="6"></feDisplacementMap></filter>
+    <filter id="stampink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3" result="n"></feTurbulence><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.5 1.55" result="m"></feColorMatrix><feComposite in="SourceGraphic" in2="m" operator="in" result="s"></feComposite><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="8" result="w"></feTurbulence><feDisplacementMap in="s" in2="w" scale="3" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap></filter>
+  </defs>
+</svg>
+
+<div class="floor" style="position: relative; min-height: 100vh; box-sizing: border-box; padding: 88px 56px 34px; display: flex; justify-content: center; align-items: flex-start; overflow: hidden">
+  <svg aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none"><rect width="100%" height="100%" filter="url(#mottle)"></rect></svg>
+
+  <figure class="snap floorx" aria-hidden="true" style="left: 6px; top: 600px; width: 210px; transform: rotate(-15deg)"><img src="/assets/img/group.jpg" alt=""></figure>
+  <div class="floorx" aria-hidden="true" style="position: absolute; left: 600px; top: 12px; width: 168px; padding: 8px 12px 10px; background: #C9F06B; transform: rotate(-4deg); box-shadow: 0 6px 8px -4px rgba(30,10,0,.5); font-family: 'Bri Hand', Kalam, cursive; font-size: 17px; line-height: 1.2; color: #24331A">contest: Dec → Feb!</div>
+
+  <div class="book" style="position: relative; width: 100%; max-width: 1300px; height: 776px; display: flex; transform: rotate(-.7deg)">
+    <!-- left-page bookmarks -->
+    <nav class="marks" aria-label="More chapters" style="position: absolute; left: 0; right: 0; top: -65px; height: 70px; z-index: -1">
+      <a class="mark" href="/method/" style="position: absolute; left: 170px; top: 6px; width: 112px; height: 150px; background: #FBF8F0; border-top: 5px solid #2A3F8F; box-sizing: border-box; padding: 6px 8px; text-decoration: none; display: flex; flex-direction: column; gap: 1px"><span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 18px; line-height: 1.1; color: #1B2B66">the method</span><span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 11px;  letter-spacing: .03em; color: #2A3F8F; white-space: nowrap; letter-spacing: 0">how it works</span></a>
+      <a class="mark" href="/cookbook/" style="position: absolute; left: 300px; top: -2px; width: 108px; height: 150px; background: #D6EFE4; box-sizing: border-box; padding: 6px 8px; text-decoration: none; display: flex; flex-direction: column; gap: 1px"><span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 18px; line-height: 1.1; color: #1B2B66">cookbook</span><span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 11px; color: #1D5E34; white-space: nowrap; letter-spacing: 0">every recipe</span></a>
+      <a class="mark" href="/pantry/" style="position: absolute; left: 428px; top: 4px; width: 96px; height: 150px; background: #F6D55C; clip-path: polygon(0 6px, 8% 0, 16% 6px, 24% 0, 32% 6px, 40% 0, 48% 6px, 56% 0, 64% 6px, 72% 0, 80% 6px, 88% 0, 96% 6px, 100% 0, 100% 100%, 0 100%); box-sizing: border-box; padding: 6px 8px; text-decoration: none; display: flex; flex-direction: column; gap: 1px"><span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 18px; line-height: 1.1; color: #1B2B66">pantry</span><span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 11px; color: #6A4A00; white-space: nowrap; letter-spacing: 0">prizes + points</span></a>
+    </nav>
+    <!-- brown paper cover, larger than the pages -->
+    <div class="kraft" aria-hidden="true" style="position: absolute; inset: -11px -16px -13px -13px; border-radius: 4px; background-color: #8F6A40; box-shadow: 0 34px 46px rgba(25,4,0,.55), 0 6px 12px rgba(25,4,0,.45)"></div>
+
+    <!-- ===== LEFT: inside of the brown-paper cover ===== -->
+    <section class="kraft leaf" aria-label="Inside cover" style="position: relative; flex: 1 1 0; min-width: 0; min-height: 776px; box-shadow: inset -26px 0 30px -18px rgba(60,30,5,.45); overflow: hidden; background: url(&quot;/assets/img/paper-left.png&quot;) center / cover no-repeat">
+      <svg aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none"><rect width="100%" height="100%" filter="url(#fibre)"></rect></svg>
+      <svg aria-hidden="true" viewBox="0 0 140 140" style="position: absolute; left: 418px; top: 462px; width: 150px; height: 150px; pointer-events: none; filter: url(#smudge)"><circle cx="70" cy="70" r="56" fill="none" stroke="#6B3F14" stroke-width="5" opacity=".28"></circle><circle cx="70" cy="70" r="50" fill="none" stroke="#6B3F14" stroke-width="1.5" opacity=".2"></circle></svg>
+
+      <div class="collage" style="position: absolute; inset: 0; opacity: 1">
+        <!-- name slip -->
+        <div style="position: absolute; left: 25px; top: 44px; width: 340px; background: #F6F1E4; border-radius: 12px; padding: 7px; box-sizing: border-box; transform: rotate(-2.4deg); box-shadow: 1px 2px 0 rgba(70,40,10,.25)">
+          <div style="border: 2.5px double #2A3F8F; border-radius: 8px; padding: 10px 16px 12px; display: flex; flex-direction: column; gap: 4px">
+            <p style="margin: 0 0 2px; text-align: center; font-family: 'Bri Hand', Kalam, cursive;  font-size: 14px; letter-spacing: .03em; color: #2A3F8F">✦ NAME SLIP ✦</p>
+            <p style="margin: 0; display: flex; align-items: baseline; gap: 8px; border-bottom: 1.5px dotted #2A3F8F; font-family: 'Bri Hand', Kalam, cursive; font-size: 11px; letter-spacing: .12em; color: #2A3F8F">NAME <span style="font-size: 17px; letter-spacing: 0px; color: rgb(27, 43, 102); white-space: nowrap">Orpheus Muthu</span></p>
+            <p style="margin: 0; display: flex; align-items: baseline; gap: 8px; border-bottom: 1.5px dotted #2A3F8F; font-family: 'Bri Hand', Kalam, cursive; font-size: 12px; letter-spacing: .12em; color: #2A3F8F">STD.&nbsp; for teens, 13-18<span style="font-family: &quot;Bri Hand&quot;, Kalam, cursive; font-size: 17px; letter-spacing: 0px; color: rgb(27, 43, 102); white-space: nowrap"><br></span></p>
+            <p style="margin: 0; display: flex; align-items: baseline; gap: 8px; border-bottom: 1.5px dotted #2A3F8F; font-family: 'Bri Hand', Kalam, cursive; font-size: 11px; letter-spacing: .12em; color: #2A3F8F">SUBJECT <span style="font-size: 17px; letter-spacing: 0px; color: rgb(27, 43, 102); white-space: nowrap">makermaxxing</span></p>
+            <p style="margin: 0; display: flex; align-items: baseline; gap: 8px; border-bottom: 1.5px dotted #2A3F8F; font-family: 'Bri Hand', Kalam, cursive; font-size: 11px; letter-spacing: .12em; color: #2A3F8F">SCHOOL <span style="font-size: 17px; letter-spacing: 0px; color: rgb(27, 43, 102); white-space: nowrap">Hack Club, #recipe</span></p>
+          </div>
+        </div><div style="position: absolute; left: 400px; top: 53px; width: 209px; border-radius: 12px; padding: 7px; box-sizing: border-box; transform: rotate(-2.4deg); box-shadow: 1px 2px 0 rgba(70,40,10,.25); height: 91px; background-color: #eee4c6">
+          <div style="border: 2.5px double #2A3F8F; border-radius: 8px; padding: 10px 16px 12px; display: flex; flex-direction: column; gap: 4px; width: 162px; height: 47px">
+            <p style="margin: 0 0 2px; text-align: center; font-family: 'Bri Hand', Kalam, cursive; font-weight: 700; font-size: 12px; letter-spacing: .32em; color: #2A3F8F">Note to future chefs:</p><p style="margin: 0 0 2px; text-align: center; font-family: 'Bri Hand', Kalam, cursive; font-weight: 700; font-size: 12px; letter-spacing: .32em; color: #2A3F8F">Join #recipe!!</p>
+
+
+
+
+          </div>
+        </div>
+
+        <!-- glued photo: the old hearth -->
+
+
+        <!-- inscription -->
+        <div style="position: absolute; left: 56px; top: 260px; width: 537px; margin: 0; font-family: 'Bri Hand', Kalam, cursive; font-size: 25px; line-height: 44px; color: #1B2B66; transform: rotate(-1deg); height: 257px"><span style="color: #2a3f8f">For you, on your first build,</span><div style="color: #2a3f8f">so you stop asking how much solder.</div><div style="color: #233e91"><span style="font-size: 20px">Cook up a hardware project, write the recipe on Instructables so anyone can remake it, and enter it in a live contest.</span><br><span style="padding-left: 180px">— Amma, June 1989</span></div></div>
+
+        <!-- Riya's conversion sticky -->
+
+
+        <!-- taped appam photo -->
+        <figure style="position: absolute; left: 32px; top: 572px; width: 168px; margin: 0; transform: rotate(5deg)">
+          <div style="background: #F4EFE3; padding: 8px; box-shadow: 2px 3px 0 rgba(60,30,5,.3)">
+            <img src="/assets/img/first-project.jpg" width="588" height="540" style="max-width: 100%; height: auto; display: block; object-fit: cover; width: 588px; aspect-ratio: 640 / 588; opacity: 0.99">
+          </div>
+          <span aria-hidden="true" style="position: absolute; left: 48px; top: -12px; width: 76px; height: 24px; background: rgba(238,226,170,.55); transform: rotate(-4deg); box-shadow: inset 0 0 0 1px rgba(255,255,255,.25)"></span>
+        </figure>
+        <p style="position: absolute; left: 219px; top: 662px; width: 128px; margin: 0; font-family: 'Bri Hand', Kalam, cursive; font-size: 16px; line-height: 1.3; color: #12401F; transform: rotate(-2deg)">← my first project that actually worked!<br><br></p>
+      </div>
+    </section>
+
+    <!-- stitched gutter -->
+    <div aria-hidden="true" style="position: relative; width: 0; z-index: 3">
+      <div style="position: absolute; top: 40px; bottom: 40px; left: -1px; border-left: 2px dashed rgba(240,232,210,.8)"></div>
+    </div>
+
+    <!-- ===== RIGHT: page one ===== -->
+    <section class="ruled leaf" aria-label="Page one" style="position: relative; flex: 1 1 0; min-width: 0; min-height: 776px; box-shadow: inset 26px 0px 30px -13px rgba(90,60,15,.35), 1px 1px 0px 0px #dcd0ae, 2px 2px 0px 0px #cdbf98, 3px 3px 0px 0px #dcd0ae, 4px 4px 0px 0px #c9b992, 5px 5px 0px 0px #d8cba6, 0px 2px 8px 3px #00000033; opacity: 1; background: url(&quot;/assets/img/paper-right.png&quot;) center / cover no-repeat">
+      <!-- bookmarks poking out of the top -->
+      <nav class="marks" aria-label="Chapters" style="position: absolute; left: 0; right: 0; top: -66px; height: 70px; z-index: -1">
+        <a class="mark" href="/" aria-current="page" style="position: absolute; left: 62px; top: 0; width: 116px; height: 150px; background: #F1CEC6; box-sizing: border-box; padding: 6px 8px; text-decoration: none; border-top: 2px dotted #C98F86; display: flex; flex-direction: column; gap: 1px"><span style="white-space-collapse: collapse"><font color="#1b2b66" face="Bri Hand, Kalam, cursive"><span style="font-size: 18px">Cover </span></font><span style="color: rgb(142, 31, 18); font-family: 'Bri Hand', Kalam, cursive; font-size: 11px; letter-spacing: .03em; text-wrap-mode: nowrap; white-space: nowrap; letter-spacing: 0">No. 048213 · 1.20</span></span>
+        </a>
+        <a class="mark" href="/tutorial/" style="position: absolute; left: 194px; top: 8px; width: 118px; height: 150px; background: #E3DCCB; box-sizing: border-box; padding: 5px 8px; text-decoration: none; display: flex; flex-direction: column; gap: 0"><span style="font-family: &quot;Bri Hand&quot;, Kalam, cursive; font-size: 18px; line-height: 1.1; color: rgb(27, 43, 102)">tutorial</span>
+          <span aria-hidden="true" style="font-family: &quot;Noto Serif Malayalam&quot;, serif; font-size: 9px; line-height: 1.3; color: rgb(85, 80, 74)">എഴുത്ത്</span>
+        </a>
+        <a class="mark" href="/rules/" style="position: absolute; left: 332px; top: -2px; width: 112px; height: 150px; background: #FBF8F0; box-sizing: border-box; padding: 5px 8px; text-decoration: none; border-top: 5px solid #B3261E; display: flex; flex-direction: column; gap: 0"><font color="#1b2b66" face="Bri Hand, Kalam, cursive"><span style="font-size: 18px">house rules</span></font><span style="color: rgb(179, 38, 30); font-family: 'Bri Hand', Kalam, cursive; font-size: 11px;  letter-spacing: .03em; white-space: nowrap; letter-spacing: 0">read first!</span>
+        </a>
+        <a class="mark" href="/kitchen/" style="position: absolute; left: 464px; top: 10px; width: 97px; height: 150px; background: #F5A3BF; box-sizing: border-box; padding: 8px 8px; text-decoration: none"><span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 18px; line-height: 1.1; color: #1B2B66">your kitchen</span></a>
+      </nav>
+
+      <svg aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; mix-blend-mode: multiply; opacity: .55"><rect width="100%" height="100%" filter="url(#paperfox)"></rect></svg>
+      <div aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 70px; width: 4px; border-left: 1.5px solid #D9848A; border-right: 1.5px solid #D9848A; opacity: .8"></div>
+      <div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 0; bottom: 0; box-shadow: inset 0 0 70px rgba(150,110,40,.28); pointer-events: none"></div>
+
+      <div class="rc" style="position: absolute; inset: 0">
+        <!-- printed date / page box -->
+        <div style="position: absolute; right: 44px; top: 26px; display: flex; gap: 16px; font-family: 'Bri Hand', Kalam, cursive; font-size: 11px; letter-spacing: .14em; color: #5C79AE">
+          <span style="display: flex; align-items: baseline; gap: 6px; border-bottom: 1px solid #A7BBDA">DATE <span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 17px; letter-spacing: 0; color: #233E91">14.6.67</span></span>
+          <span style="display: flex; align-items: baseline; gap: 6px; border-bottom: 1px solid #A7BBDA">PAGE <span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 17px; letter-spacing: 0; color: #233E91">1</span></span>
+        </div>
+
+        <div class="ship" role="img" aria-label="You ship a hardware build and its recipe. We ship parts and prizes." style="position: absolute; left: 470px; top: 138px; width: 170px; height: 170px; box-sizing: border-box; padding: 5px; border-radius: 50%; border: 3px solid #C0262D; transform: rotate(-11deg); filter: url(#stampink); mix-blend-mode: multiply; opacity: .95; z-index: 2">
+          <div style="width: 100%; height: 100%; box-sizing: border-box; border-radius: 50%; border: 1.5px solid #C0262D; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: #C0262D">
+            <span style="font-family: 'Old Standard TT', Didot, serif; font-weight: 700; font-size: 17px; letter-spacing: .08em; line-height: 1">YOU SHIP</span>
+            <span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 14px; line-height: 1.12; padding: 3px 22px 0">a hardware build + its recipe</span>
+            <span aria-hidden="true" style="display: block; width: 96px; border-top: 2px dashed #C0262D; margin: 6px 0 5px"></span>
+            <span style="font-family: 'Old Standard TT', Didot, serif; font-weight: 700; font-size: 17px; letter-spacing: .08em; line-height: 1">WE SHIP</span>
+            <span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 14px; line-height: 1.12; padding-top: 3px">parts &amp; prizes</span>
+          </div>
+        </div>
+        <p lang="ml" style="position: absolute; left: 96px; top: 25px; margin: 0; font-family: Chilanka, cursive; font-size: 30px; line-height: 1.2; color: #233E91; opacity: 0.52">ഹാക്ക് ക്ലബ്</p>
+        <h1 style="position: absolute; left: 91px; top: 68px; margin: 0; font-family: 'Bri Hand', Kalam, cursive; font-weight: 400; font-size: 62px; line-height: 1.05; color: #233E91; transform: rotate(-1.5deg)">Recipe: A Hack Club YSWS</h1>
+
+
+        <p style="position: absolute; left: 96px; top: 206px; width: 368px; margin: 0; font-family: 'Bri Hand', Kalam, cursive; font-size: 22px; line-height: 34px; color: #233E91"><span style="background: linear-gradient(176deg, transparent 0 30%, rgba(247,226,74,.78) 30% 88%, transparent 88%); padding: 0 3px">Build it. Write the recipe.</span> <span style="background: linear-gradient(183deg, transparent 0 32%, rgba(255,150,196,.65) 32% 86%, transparent 86%); padding: 0 3px">Serve it at the Instructables contest.</span></p>
+
+        <h2 style="position: absolute; left: 96px; top: 318px; margin: 0; font-family: 'Bri Hand', Kalam, cursive; font-weight: 400; font-size: 25px; line-height: 1.1; color: #233E91; text-decoration: underline double; text-underline-offset: 6px">What's inside?</h2>
+
+        <ol class="idx" style="position: absolute; left: 96px; right: 46px; top: 358px; list-style: none; margin: 0; padding: 0; font-family: 'Bri Hand', Kalam, cursive; font-size: 19px; line-height: 30px; color: #233E91">
+          <li style="display: flex; align-items: baseline; gap: 8px"><a href="/method/">Prep the build</a><span style="flex: 1; border-bottom: 2px dotted #7C8FBF; transform: translateY(-6px)"></span><span>3</span></li>
+          <li style="display: flex; align-items: baseline; gap: 8px"><a href="/kitchen/" data-om-label="Log your hours as you cook">Log your hours as you cook</a><span style="flex: 1; border-bottom: 2px dotted #7C8FBF; transform: translateY(-6px)"></span><span>7</span></li>
+          <li style="display: flex; align-items: baseline; gap: 8px"><a href="/method/">Build it for real</a><span style="flex: 1; border-bottom: 2px dotted #7C8FBF; transform: translateY(-6px)"></span><span>11</span></li>
+          <li style="display: flex; align-items: baseline; gap: 8px"><a href="/tutorial/">Write the recipe</a><span style="flex: 1; border-bottom: 2px dotted #7C8FBF; transform: translateY(-6px)"></span><span>15</span></li>
+          <li style="display: flex; align-items: baseline; gap: 8px"><a href="/tutorial/">Post it on Instructables</a><span style="flex: 1; border-bottom: 2px dotted #7C8FBF; transform: translateY(-6px)"></span><span style="font-family: 'Bri Hand', Kalam, cursive">18</span></li>
+          <li style="display: flex; align-items: baseline; gap: 8px"><a href="/method/">Enter the live contest</a><span style="flex: 1; border-bottom: 2px dotted #7C8FBF; transform: translateY(-6px)"></span><span><s style="opacity: .7">21</s> 22</span></li>
+          <li style="display: flex; align-items: baseline; gap: 8px; font-family: 'Bri Hand', Kalam, cursive; font-size: 18px; color: #1D5E34"><a href="/pantry/" style="color: #1D5E34">Win it! along with prizes from us ;)</a><span style="flex: 1; border-bottom: 2px dotted #6E9A7C; transform: translateY(-6px)"></span><span>26</span></li>
+          <li style="display: flex; align-items: baseline; gap: 8px; font-family: 'Bri Hand', Kalam, cursive; font-size: 19px; color: #4E4A44"><a href="/cookbook/" style="color: #4E4A44; font-family: 'Bri Hand', Kalam, cursive; font-size: 17px">help others make it maybe??</a><span style="flex: 1; border-bottom: 2px dotted #9A958C; transform: translateY(-6px)"></span><span>31</span></li>
+        </ol>
+
+
+        <div class="special" style="position: absolute; left: 172px; top: 601px; width: 344px; padding: 6px 12px 8px; border: 2px solid #233E91; border-radius: 3px 14px 5px 11px; font-family: 'Bri Hand', Kalam, cursive; font-size: 17px; line-height: 28px; color: #233E91; opacity: 0.84; padding-top: 7px; padding-bottom: 6px; padding-right: 9px; padding-left: 13px; height: 89px; border-style: solid"><span><u>Today's special:</u> ഇന്നത്തെ സ്പെഷ്യൽ<br><br></span><div style="font-size: 26px; line-height: 1; font-family: 'Bri Hand', Kalam, cursive; position: absolute; left: 15px; top: 38px">Anything Goes 2027</div><div style="font-size: 14px; line-height: 1; font-family: 'Bri Hand', Kalam, cursive; position: absolute; left: 13px; top: 72px">on instructables.com \\ Dec - Feb</div></div>
+        
+        <!-- turmeric thumbprint -->
+        <svg aria-hidden="true" viewBox="0 0 80 100" style="position: absolute; left: 108px; top: 640px; width: 70px; height: 88px; opacity: 0.23; filter: url(#smudge); transform: rotate(-18deg)">
+          <ellipse cx="40" cy="50" rx="30" ry="40" fill="#E2A521" opacity=".35"></ellipse>
+          <g fill="none" stroke="#C98C12" stroke-width="2" opacity=".75">
+            <ellipse cx="40" cy="52" rx="7" ry="10"></ellipse><ellipse cx="40" cy="52" rx="12" ry="16"></ellipse><ellipse cx="40" cy="51" rx="17" ry="22"></ellipse><ellipse cx="40" cy="50" rx="22" ry="29"></ellipse><ellipse cx="40" cy="49" rx="27" ry="35"></ellipse>
+          </g>
+        </svg>
+        <div aria-hidden="true" style="position: absolute; left: 400px; top: 470px; width: 120px; height: 90px; border-radius: 50%; background: rgba(170,120,30,.10); filter: blur(3px)"></div>
+
+        <!-- P.T.O. -->
+        <a class="pto" href="/kitchen/" style="position: absolute; right: 0; bottom: 0; display: flex; align-items: flex-end; gap: 10px; padding: 0 0 0 20px; text-decoration: none">
+
+          <span style="font-family: 'Bri Hand', Kalam, cursive; font-size: 27px; line-height: 1; color: #233E91; padding-bottom: 17px; position: static; opacity: 0.91">Start Now →</span><span class="ear" aria-hidden="true" style="display: block; width: 58px; height: 58px; background: linear-gradient(315deg, #8F6A40 50%, #D9CDA8 50%); box-shadow: -3px -3px 6px rgba(70,40,5,.2)"></span>
+        </a>
+      </div>
+    </section>
+    <!-- ===== things tucked into the book: photos, tape, stickers ===== -->
+    <div class="scatter" aria-hidden="true" style="position: absolute; inset: 0; z-index: 5; pointer-events: none">
+      <a href="https://hackclub.com" aria-label="Hack Club" style="position: absolute; left: -6px; top: -30px; width: 128px; pointer-events: auto; display: block"><img src="/assets/img/hack-club-flag.svg" alt="Hack Club" style="display: block; width: 128px; height: auto"></a>
+      <span class="washi" style="left: 300px; top: 32px; width: 84px; transform: rotate(38deg); background: repeating-linear-gradient(90deg, #8FD6BE 0 8px, #A9E2CF 8px 16px)"></span>
+      <span class="washi" style="left: 584px; top: 36px; width: 62px; transform: rotate(-24deg); background: #F7A8C4"></span>
+
+      <figure class="snap" style="left: 572px; top: 160px; width: 122px; transform: rotate(-7deg)"><img src="/assets/img/soldering.jpg" alt=""></figure>
+      <span class="washi" style="left: 600px; top: 150px; width: 68px; transform: rotate(-12deg); background: radial-gradient(circle at 4px 4px, #E9B527 2px, transparent 2.5px) 0 0 / 9px 9px, #FBE38A"></span>
+
+      <figure class="snap" style="left: 430px; top: 540px; width: 178px; padding: 9px 9px 38px; transform: rotate(6deg)"><img src="/assets/img/laptops.jpg" alt=""><figcaption style="position: absolute; left: 12px; right: 10px; bottom: 9px; font-family: 'Bri Hand', Kalam, cursive; font-size: 14px; line-height: 1; color: #2A3F8F; white-space: nowrap">write it all down!</figcaption></figure>
+      <span class="washi" style="left: 486px; top: 540px; width: 74px; transform: rotate(4deg); background: repeating-linear-gradient(135deg, #F7A8C4 0 6px, #FBD1E0 6px 12px)"></span>
+
+      <figure class="snap" style="left: 664px; top: 640px; width: 150px; padding: 7px 7px 28px; transform: rotate(-5deg)"><img src="/assets/img/hackpad.jpg" alt=""><figcaption style="position: absolute; left: 10px; right: 8px; bottom: 7px; font-family: 'Bri Hand', Kalam, cursive; font-size: 14px; line-height: 1; color: #2A3F8F">a hackpad!</figcaption></figure>
+      <span class="washi" style="left: 646px; top: 652px; width: 58px; transform: rotate(-48deg); background: repeating-linear-gradient(90deg, #8FD6BE 0 8px, #A9E2CF 8px 16px)"></span>
+
+
+      <svg viewBox="0 0 40 40" style="position: absolute; left: 920px; top: 436px; width: 30px; height: 30px; transform: rotate(-12deg)"><path d="M20 2l5.3 11.6 12.7 1.3-9.5 8.5 2.7 12.5L20 29.6 8.8 35.9l2.7-12.5L2 14.9l12.7-1.3z" fill="#E9B527" stroke="#B98A10" stroke-width="1.2"></path></svg>
+      <svg viewBox="0 0 240 80" style="position: absolute; left: 1030px; top: 702px; width: 236px; height: 78px; transform: rotate(-3deg)"><path d="M18 46C14 22 70 8 128 9s104 12 100 34-60 31-118 30S16 66 22 40c3-10 20-18 36-21" fill="none" stroke="#C8231B" stroke-width="2.6" stroke-linecap="round"></path></svg>
+      <svg viewBox="0 0 60 30" style="position: absolute; left: 104px; top: 296px; width: 54px; height: 22px; transform: rotate(-3deg)"><path d="M4 18c8-10 12 8 20-2s12 8 20-2 8 6 12 2" fill="none" stroke="#C8231B" stroke-width="2.4" stroke-linecap="round"></path></svg>
+      <span style="position: absolute; left: 452px; top: 268px; font-family: 'Bri Hand', Kalam, cursive; font-size: 20px; color: #C8231B; transform: rotate(-8deg)">← yes, you!</span>
+    </div>
+  </div>
+
+  <p style="position: absolute; right: 22px; bottom: 7px; margin: 0; font-family: 'Bri Hand', Kalam, cursive; font-size: 12px; color: #F0C9B8">a Julia, Briyan, Tanuki YSWS &lt;3</p>
+</div>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>
